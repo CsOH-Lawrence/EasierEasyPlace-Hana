@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "easiereasyplace",
+  "version": "${version}",
+  "name": "更轻松的轻松放置（Hana 联动版）",
+  "description": "Litematica 的远距轻松放置、轻松挖掘与安全排流体增强，支持投影打印机 Hana 版（litematica-printer-hana）联动。",
+  "authors": ["CsOH.SES"],
+  "contact": {
+    "sources": "https://github.com/CsOH-Lawrence/EasierEasyPlace"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ses.csoh.easiereasyplace.EasierEasyPlaceClient"
+    ]
+  },
+  "mixins": [
+    "easiereasyplace.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "fabric-api": "*",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "litematica": ">=0.27.1",
+    "malilib": ">=0.28.2"
+  },
+  "suggests": {
+    "litematica-printer": "*"
+  }
+}
