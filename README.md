@@ -1,6 +1,6 @@
 # 更轻松的轻松放置 · 投影打印机 Hana 联动版（EasierEasyPlace-Hana）
 
-`EasierEasyPlace` 的独立联动分支，面向同时安装 **投影打印机 Hana 版（`litematica-printer-hana` / `litematica-printer`）** 的 Minecraft Fabric 客户端玩家（同步提供 `26.1.2` / `26.2` / `1.21.1` / `1.20.1` 四个端口）。
+`EasierEasyPlace` 的独立联动分支，面向同时安装 **投影打印机 Hana 版（`litematica-printer-hana` / `litematica-printer`）** 的 Minecraft Fabric 客户端玩家（同步提供 `26.3` / `26.2` / `26.1.2` / `1.21.1` / `1.20.1` 五个端口）。
 
 > 本模组与原版 `easiereasyplace` 使用相同的 `mod_id`（防止同时放进 `mods/` 导致重复注入），请**二选一**安装，无需重复安装普通版。即使未安装 `litematica-printer-hana`，本模组也可独立运行，零硬依赖。
 
